@@ -1,0 +1,15 @@
+id: the identification number
+name: the full name of students
+major: Computer Science, Electric Engineering, Mathematics, Information Science, Liberal Arts, and others.
+gender: M (for Male), F (for Female)
+c01-c10: The score of a course C01, C02, …, C10.
+academic: The academic performance
+campus: Campus evolvement attribute record how many student-organizations joined, how many events participated/organized, etc.
+internship: Internship record how many internship the student have taken. To quantify it, we use the # of months for this record. Full time internship contributes 100% month and parr-time contributes 50% of time. For example, a student have a part-time internship for 2 months, and a full-time internship for 3 months, the total month will be 2/2 + 3 = 5.
+AtRisk: We may identify students at risk and reach out to help them (0 as no risk, 3 as high risk)
+graduate_program: The likelihood of the student will continue in a graduate program
+government: The likelihood of the student will take a government position
+industry: The likelihood of the student will take an industry position
+placement: The possible placement includes graduate program, industry positions, government. It will be measured by 0 to 3 where 0 is no placement, and 3 is highest.
+annual: The annual salary of the student.
+elective: the list of enrolled elective courses
